@@ -28,7 +28,7 @@
     "graphqlQuery": "",
     "codeExamples": [],
     "auth": [],
-    "_id": "6ada4f21a811234d2ec1e1e9"
+    "_id": "6b2a83ca58e35507f272961f"
   },
   "responses": [
     {
@@ -42,13 +42,13 @@
           "valueType": "anyOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "integer",
               "string"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
           "complexItems": [
             [],
@@ -63,15 +63,15 @@
           "valueType": "anyOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "Option 1",
               "Option 2",
               "Option 3",
               "string"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
           "complexItems": [
             [],
@@ -88,6 +88,9 @@
           "valueType": "anyOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "CardMethod",
               "BankTransferMethod",
@@ -100,9 +103,6 @@
                 "bank_transfer": "#/components/schemas/BankTransferMethod",
                 "wallet": "#/components/schemas/WalletMethod"
               }
-            },
-            "xml": {
-              "prefix": null
             }
           },
           "complexItems": [
@@ -148,13 +148,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "boolean",
                     "string"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [],
@@ -254,13 +254,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "Option 1",
                     "string"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [],
@@ -294,14 +294,14 @@
           "valueType": "anyOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "integer",
               "ContactInfo",
               "object"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
           "complexItems": [
             [],
@@ -340,14 +340,14 @@
                     "valueType": "anyOf",
                     "items": [],
                     "options": {
+                      "xml": {
+                        "prefix": null
+                      },
                       "schemaNames": [
                         "EmailContact",
                         "PhoneContact",
                         "PostalContact"
-                      ],
-                      "xml": {
-                        "prefix": null
-                      }
+                      ]
                     },
                     "complexItems": [
                       [
@@ -454,13 +454,13 @@
                               "valueType": "anyOf",
                               "items": [],
                               "options": {
+                                "xml": {
+                                  "prefix": null
+                                },
                                 "schemaNames": [
                                   "string",
                                   "null"
-                                ],
-                                "xml": {
-                                  "prefix": null
-                                }
+                                ]
                               },
                               "complexItems": [
                                 [],
@@ -492,13 +492,13 @@
                               "valueType": "anyOf",
                               "items": [],
                               "options": {
+                                "xml": {
+                                  "prefix": null
+                                },
                                 "schemaNames": [
                                   "string",
                                   "integer"
-                                ],
-                                "xml": {
-                                  "prefix": null
-                                }
+                                ]
                               },
                               "complexItems": [
                                 [],
@@ -554,13 +554,13 @@
           "valueType": "anyOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "string",
               "null"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
           "complexItems": [
             [],
@@ -619,13 +619,13 @@
           "valueType": "oneOf",
           "items": [],
           "options": {
+            "xml": {
+              "prefix": null
+            },
             "schemaNames": [
               "OutcomeBase",
               "OutcomeBase"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
           "complexItems": [
             [
@@ -654,13 +654,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "number",
                     "null"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [],
@@ -676,13 +676,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "object",
                     "object"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [
@@ -695,13 +695,13 @@
                       "valueType": "anyOf",
                       "items": [],
                       "options": {
+                        "xml": {
+                          "prefix": null
+                        },
                         "schemaNames": [
                           "string",
                           "integer"
-                        ],
-                        "xml": {
-                          "prefix": null
-                        }
+                        ]
                       },
                       "complexItems": [
                         [],
@@ -719,13 +719,13 @@
                       "valueType": "anyOf",
                       "items": [],
                       "options": {
+                        "xml": {
+                          "prefix": null
+                        },
                         "schemaNames": [
                           "string",
                           "integer"
-                        ],
-                        "xml": {
-                          "prefix": null
-                        }
+                        ]
                       },
                       "complexItems": [
                         [],
@@ -762,13 +762,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "number",
                     "null"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [],
@@ -784,13 +784,13 @@
                 "valueType": "anyOf",
                 "items": [],
                 "options": {
+                  "xml": {
+                    "prefix": null
+                  },
                   "schemaNames": [
                     "string",
                     "object"
-                  ],
-                  "xml": {
-                    "prefix": null
-                  }
+                  ]
                 },
                 "complexItems": [
                   [],
@@ -836,13 +836,13 @@
                       "valueType": "anyOf",
                       "items": [],
                       "options": {
+                        "xml": {
+                          "prefix": null
+                        },
                         "schemaNames": [
                           "boolean",
                           "object"
-                        ],
-                        "xml": {
-                          "prefix": null
-                        }
+                        ]
                       },
                       "complexItems": [
                         [],
@@ -856,13 +856,13 @@
                             "valueType": "anyOf",
                             "items": [],
                             "options": {
+                              "xml": {
+                                "prefix": null
+                              },
                               "schemaNames": [
                                 "string",
                                 "integer"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
                             "complexItems": [
                               [],

@@ -1,7 +1,11 @@
 {
   "logical_page_id": "6ac66d89b1159540ad00e9d9",
-  "endpoints": {},
+  "endpoints": {
+    "method": "",
+    "path": ""
+  },
   "request": null,
+  "responses": [],
   "showBaseUrl": false,
   "showLanguageBox": false,
   "showRequestDescription": true,
