@@ -2,6 +2,8 @@
 
 Sample spec built to exercise complex `anyOf` composition in documentation tooling.
 
+mariko's cvlilebebi
+
 Patterns covered:
 
 1.  anyOf of primitives (integer | string)
