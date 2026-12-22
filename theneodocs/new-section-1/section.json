@@ -1,0 +1,20 @@
+{
+  "logical_page_id": "6b2a834d58e35507f272903f",
+  "endpoints": {
+    "method": "",
+    "path": ""
+  },
+  "request": null,
+  "responses": [],
+  "showBaseUrl": false,
+  "showLanguageBox": false,
+  "showRequestDescription": true,
+  "showResponseDescription": true,
+  "errorCodes": [],
+  "statusCodes": [],
+  "dataExample": [],
+  "endpointSummary": [],
+  "endpointSummaryShowParams": true,
+  "errorCodesDisplayOnRight": true,
+  "statusCodesDisplayOnRight": true
+}
