@@ -1,0 +1,162 @@
+{
+  "id": "6ac66d89b1159540ad00e9a9",
+  "name": "anyof",
+  "lastExport": "2026-12-22T10:02:12.426Z",
+  "baseUrl": "https://api.orbit-commerce.example/v1",
+  "productionTitle": "",
+  "sandboxBaseUrl": "",
+  "sandboxTitle": "",
+  "environments": [],
+  "sections": [
+    {
+      "name": "Orbit Commerce API (anyOf stress test)",
+      "slug": "orbit-commerce-api-anyof-stress-test",
+      "children": [],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac66d89b1159540ad00e9cb"
+    },
+    {
+      "name": "Customers",
+      "slug": "customers",
+      "children": [
+        {
+          "name": "Partially update a customer",
+          "slug": "customers/partially-update-a-customer",
+          "children": [],
+          "icon": "",
+          "isHeader": false,
+          "externalPageLink": "",
+          "isNewTab": false,
+          "label": null,
+          "logical_page_id": "6ac66d89b1159540ad00e9d1"
+        }
+      ],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac66d89b1159540ad00e9cd"
+    },
+    {
+      "name": "Payments",
+      "slug": "payments",
+      "children": [
+        {
+          "name": "Create one payment or a batch",
+          "slug": "payments/create-one-payment-or-a-batch",
+          "children": [],
+          "icon": "",
+          "isHeader": false,
+          "externalPageLink": "",
+          "isNewTab": false,
+          "label": null,
+          "logical_page_id": "6ac66d89b1159540ad00e9d5"
+        },
+        {
+          "name": "Get a payment",
+          "slug": "payments/get-a-payment",
+          "children": [],
+          "icon": "",
+          "isHeader": false,
+          "externalPageLink": "",
+          "isNewTab": false,
+          "label": null,
+          "logical_page_id": "6ac66d89b1159540ad00e9d7"
+        }
+      ],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac66d89b1159540ad00e9d3"
+    },
+    {
+      "name": "Search",
+      "slug": "search",
+      "children": [
+        {
+          "name": "Search across resources with a recursive filter tree",
+          "slug": "search/search-across-resources-with-a-recursive-filter-tree",
+          "children": [],
+          "icon": "",
+          "isHeader": false,
+          "externalPageLink": "",
+          "isNewTab": false,
+          "label": null,
+          "logical_page_id": "6ac66d89b1159540ad00e9db"
+        }
+      ],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac66d89b1159540ad00e9d9"
+    },
+    {
+      "name": "Events",
+      "slug": "events",
+      "children": [
+        {
+          "name": "List events with heterogeneous payloads",
+          "slug": "events/list-events-with-heterogeneous-payloads",
+          "children": [],
+          "icon": "",
+          "isHeader": false,
+          "externalPageLink": "",
+          "isNewTab": false,
+          "label": null,
+          "logical_page_id": "6ac66d89b1159540ad00e9df"
+        }
+      ],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac66d89b1159540ad00e9dd"
+    },
+    {
+      "name": "New Section",
+      "slug": "new-section",
+      "children": [],
+      "icon": "",
+      "isHeader": false,
+      "externalPageLink": "",
+      "isNewTab": false,
+      "label": null,
+      "logical_page_id": "6ac8bf3205d2e25564a7ed51"
+    }
+  ],
+  "tabs": [
+    {
+      "title": "New tab 1",
+      "slug": "new-tab-1",
+      "sections": [
+        "orbit-commerce-api-anyof-stress-test",
+        "customers",
+        "payments",
+        "search",
+        "events"
+      ],
+      "iconUrl": "",
+      "svgCode": ""
+    },
+    {
+      "title": "New tab 2",
+      "slug": "new-tab-2",
+      "sections": [
+        "new-section"
+      ],
+      "iconUrl": "",
+      "svgCode": ""
+    }
+  ],
+  "isSinglePage": true
+}

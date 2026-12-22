@@ -1,0 +1,1210 @@
+{
+  "logical_page_id": "6ac66d89b1159540ad00e9df",
+  "endpoints": {
+    "method": "get",
+    "path": "/events"
+  },
+  "request": {
+    "query": [
+      {
+        "name": "since",
+        "description": "ISO timestamp, Unix epoch seconds, or a relative duration like `-24h`.",
+        "isRequired": false,
+        "valueType": "string",
+        "options": {},
+        "value": "",
+        "items": []
+      }
+    ],
+    "body": [],
+    "header": [],
+    "path": [],
+    "contentType": "",
+    "graphqlQuery": "",
+    "codeExamples": []
+  },
+  "responses": [
+    {
+      "name": "200",
+      "description": "Events",
+      "status": "OK",
+      "statusCode": 200,
+      "body": [
+        {
+          "name": "data",
+          "description": "",
+          "isRequired": true,
+          "valueType": "array",
+          "options": {},
+          "items": [
+            {
+              "name": "0",
+              "description": "",
+              "isRequired": false,
+              "valueType": "array",
+              "options": {},
+              "items": [
+                {
+                  "name": "id",
+                  "description": "",
+                  "isRequired": true,
+                  "valueType": "string",
+                  "options": {},
+                  "items": [],
+                  "value": ""
+                },
+                {
+                  "name": "type",
+                  "description": "",
+                  "isRequired": true,
+                  "valueType": "string",
+                  "options": {},
+                  "items": [],
+                  "value": ""
+                },
+                {
+                  "name": "createdAt",
+                  "description": "",
+                  "isRequired": false,
+                  "valueType": "anyOf",
+                  "options": {
+                    "schemaNames": [
+                      "string",
+                      "integer"
+                    ]
+                  },
+                  "items": [],
+                  "value": "",
+                  "complexItems": [
+                    [],
+                    []
+                  ]
+                },
+                {
+                  "name": "data",
+                  "description": "Event payload — three levels of anyOf nesting.",
+                  "isRequired": true,
+                  "valueType": "anyOf",
+                  "options": {
+                    "schemaNames": [
+                      "PaymentEventData",
+                      "CustomerEventData",
+                      "GenericEventData"
+                    ]
+                  },
+                  "items": [],
+                  "value": "",
+                  "complexItems": [
+                    [
+                      {
+                        "name": "payment",
+                        "description": "",
+                        "isRequired": false,
+                        "valueType": "allOf",
+                        "options": {},
+                        "items": [
+                          {
+                            "name": "amount",
+                            "description": "Integer minor units (2599) or a decimal string (\"25.99\"). anyOf of primitives.",
+                            "isRequired": true,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "integer",
+                                "string"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "currency",
+                            "description": "String-literal union via anyOf + const, with an open-ended fallback.",
+                            "isRequired": true,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "Option 1",
+                                "Option 2",
+                                "Option 3",
+                                "string"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              [],
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "method",
+                            "description": "anyOf with a discriminator. Renderers should still show all three branches.",
+                            "isRequired": true,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "CardMethod",
+                                "BankTransferMethod",
+                                "WalletMethod"
+                              ],
+                              "discriminator": {
+                                "propertyName": "type",
+                                "mapping": {
+                                  "card": "#/components/schemas/CardMethod",
+                                  "bank_transfer": "#/components/schemas/BankTransferMethod",
+                                  "wallet": "#/components/schemas/WalletMethod"
+                                }
+                              }
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [
+                                {
+                                  "name": "type",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "cardToken",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "threeDSecure",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "boolean",
+                                      "string"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [],
+                                    []
+                                  ]
+                                }
+                              ],
+                              [
+                                {
+                                  "name": "type",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "iban",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "accountNumber",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "routingNumber",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                }
+                              ],
+                              [
+                                {
+                                  "name": "type",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "provider",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "Option 1",
+                                      "string"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [],
+                                    []
+                                  ]
+                                },
+                                {
+                                  "name": "walletToken",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "name": "customer",
+                            "description": "Existing customer ID, or an inline customer to create (anyOf mixing $ref and inline).",
+                            "isRequired": false,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "integer",
+                                "ContactInfo",
+                                "object"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              [],
+                              [
+                                {
+                                  "name": "newCustomer",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "object",
+                                  "options": {},
+                                  "items": [
+                                    {
+                                      "name": "nickname",
+                                      "description": "",
+                                      "isRequired": false,
+                                      "valueType": "string",
+                                      "options": {},
+                                      "items": [],
+                                      "value": ""
+                                    },
+                                    {
+                                      "name": "contact",
+                                      "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
+                                      "isRequired": false,
+                                      "valueType": "anyOf",
+                                      "options": {
+                                        "schemaNames": [
+                                          "EmailContact",
+                                          "PhoneContact",
+                                          "PostalContact"
+                                        ]
+                                      },
+                                      "items": [],
+                                      "value": "",
+                                      "complexItems": [
+                                        [
+                                          {
+                                            "name": "email",
+                                            "description": "",
+                                            "isRequired": true,
+                                            "valueType": "string",
+                                            "options": {
+                                              "format": "email"
+                                            },
+                                            "items": [],
+                                            "value": ""
+                                          },
+                                          {
+                                            "name": "emailVerified",
+                                            "description": "",
+                                            "isRequired": false,
+                                            "valueType": "boolean",
+                                            "options": {},
+                                            "items": [],
+                                            "value": ""
+                                          }
+                                        ],
+                                        [
+                                          {
+                                            "name": "phone",
+                                            "description": "",
+                                            "isRequired": true,
+                                            "valueType": "string",
+                                            "options": {
+                                              "pattern": "^\\+[1-9]\\d{6,14}$"
+                                            },
+                                            "items": [],
+                                            "value": ""
+                                          },
+                                          {
+                                            "name": "smsOptIn",
+                                            "description": "",
+                                            "isRequired": false,
+                                            "valueType": "boolean",
+                                            "options": {},
+                                            "items": [],
+                                            "value": ""
+                                          }
+                                        ],
+                                        [
+                                          {
+                                            "name": "address",
+                                            "description": "",
+                                            "isRequired": true,
+                                            "valueType": "object",
+                                            "options": {},
+                                            "items": [
+                                              {
+                                                "name": "line1",
+                                                "description": "",
+                                                "isRequired": false,
+                                                "valueType": "string",
+                                                "options": {},
+                                                "items": [],
+                                                "value": ""
+                                              },
+                                              {
+                                                "name": "line2",
+                                                "description": "",
+                                                "isRequired": false,
+                                                "valueType": "anyOf",
+                                                "options": {
+                                                  "schemaNames": [
+                                                    "string",
+                                                    "null"
+                                                  ]
+                                                },
+                                                "items": [],
+                                                "value": "",
+                                                "complexItems": [
+                                                  [],
+                                                  []
+                                                ]
+                                              },
+                                              {
+                                                "name": "city",
+                                                "description": "",
+                                                "isRequired": false,
+                                                "valueType": "string",
+                                                "options": {},
+                                                "items": [],
+                                                "value": ""
+                                              },
+                                              {
+                                                "name": "postalCode",
+                                                "description": "",
+                                                "isRequired": false,
+                                                "valueType": "anyOf",
+                                                "options": {
+                                                  "schemaNames": [
+                                                    "string",
+                                                    "integer"
+                                                  ]
+                                                },
+                                                "items": [],
+                                                "value": "",
+                                                "complexItems": [
+                                                  [],
+                                                  []
+                                                ]
+                                              },
+                                              {
+                                                "name": "country",
+                                                "description": "",
+                                                "isRequired": true,
+                                                "valueType": "string",
+                                                "options": {
+                                                  "pattern": "^[A-Z]{2}$"
+                                                },
+                                                "items": [],
+                                                "value": ""
+                                              }
+                                            ],
+                                            "value": ""
+                                          }
+                                        ]
+                                      ]
+                                    }
+                                  ],
+                                  "value": ""
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "name": "idempotencyKey",
+                            "description": "Any string except the reserved value `retry` (anyOf combined with not).",
+                            "isRequired": false,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "id",
+                            "description": "",
+                            "isRequired": true,
+                            "valueType": "string",
+                            "options": {},
+                            "items": [],
+                            "value": ""
+                          },
+                          {
+                            "name": "status",
+                            "description": "",
+                            "isRequired": true,
+                            "valueType": "string",
+                            "options": {
+                              "enumValue": [
+                                {
+                                  "value": "pending"
+                                },
+                                {
+                                  "value": "succeeded"
+                                },
+                                {
+                                  "value": "failed"
+                                },
+                                {
+                                  "value": "refunded"
+                                }
+                              ]
+                            },
+                            "items": [],
+                            "value": "pending"
+                          },
+                          {
+                            "name": "outcome",
+                            "description": "oneOf -> allOf -> anyOf nesting. Each outcome type extends a base and adds a\nreason that is itself an anyOf.\n",
+                            "isRequired": false,
+                            "valueType": "oneOf",
+                            "options": {
+                              "schemaNames": [
+                                "OutcomeBase",
+                                "OutcomeBase"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [
+                                {
+                                  "name": "kind",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "riskScore",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [],
+                                    []
+                                  ]
+                                },
+                                {
+                                  "name": "settlement",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "object",
+                                      "object"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [
+                                      {
+                                        "name": "settledAt",
+                                        "description": "",
+                                        "isRequired": false,
+                                        "valueType": "anyOf",
+                                        "options": {
+                                          "schemaNames": [
+                                            "string",
+                                            "integer"
+                                          ]
+                                        },
+                                        "items": [],
+                                        "value": "",
+                                        "complexItems": [
+                                          [],
+                                          []
+                                        ]
+                                      }
+                                    ],
+                                    [
+                                      {
+                                        "name": "expectedAt",
+                                        "description": "",
+                                        "isRequired": false,
+                                        "valueType": "anyOf",
+                                        "options": {
+                                          "schemaNames": [
+                                            "string",
+                                            "integer"
+                                          ]
+                                        },
+                                        "items": [],
+                                        "value": "",
+                                        "complexItems": [
+                                          [],
+                                          []
+                                        ]
+                                      }
+                                    ]
+                                  ]
+                                }
+                              ],
+                              [
+                                {
+                                  "name": "kind",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "riskScore",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [],
+                                    []
+                                  ]
+                                },
+                                {
+                                  "name": "reason",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "anyOf",
+                                  "options": {
+                                    "schemaNames": [
+                                      "string",
+                                      "object"
+                                    ]
+                                  },
+                                  "items": [],
+                                  "value": "",
+                                  "complexItems": [
+                                    [],
+                                    [
+                                      {
+                                        "name": "code",
+                                        "description": "",
+                                        "isRequired": true,
+                                        "valueType": "string",
+                                        "options": {},
+                                        "items": [],
+                                        "value": ""
+                                      },
+                                      {
+                                        "name": "message",
+                                        "description": "",
+                                        "isRequired": true,
+                                        "valueType": "string",
+                                        "options": {},
+                                        "items": [],
+                                        "value": ""
+                                      },
+                                      {
+                                        "name": "retryable",
+                                        "description": "",
+                                        "isRequired": false,
+                                        "valueType": "anyOf",
+                                        "options": {
+                                          "schemaNames": [
+                                            "boolean",
+                                            "object"
+                                          ]
+                                        },
+                                        "items": [],
+                                        "value": "",
+                                        "complexItems": [
+                                          [],
+                                          [
+                                            {
+                                              "name": "retryAfter",
+                                              "description": "",
+                                              "isRequired": false,
+                                              "valueType": "anyOf",
+                                              "options": {
+                                                "schemaNames": [
+                                                  "string",
+                                                  "integer"
+                                                ]
+                                              },
+                                              "items": [],
+                                              "value": "",
+                                              "complexItems": [
+                                                [],
+                                                []
+                                              ]
+                                            }
+                                          ]
+                                        ]
+                                      }
+                                    ]
+                                  ]
+                                }
+                              ]
+                            ]
+                          }
+                        ],
+                        "value": ""
+                      },
+                      {
+                        "name": "previous",
+                        "description": "",
+                        "isRequired": false,
+                        "valueType": "anyOf",
+                        "options": {
+                          "schemaNames": [
+                            "object",
+                            "null"
+                          ]
+                        },
+                        "items": [],
+                        "value": "",
+                        "complexItems": [
+                          [
+                            {
+                              "name": "status",
+                              "description": "",
+                              "isRequired": false,
+                              "valueType": "string",
+                              "options": {},
+                              "items": [],
+                              "value": ""
+                            }
+                          ],
+                          []
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "name": "customer",
+                        "description": "",
+                        "isRequired": false,
+                        "valueType": "object",
+                        "options": {},
+                        "items": [
+                          {
+                            "name": "id",
+                            "description": "",
+                            "isRequired": true,
+                            "valueType": "integer",
+                            "options": {},
+                            "items": [],
+                            "value": ""
+                          },
+                          {
+                            "name": "nickname",
+                            "description": "",
+                            "isRequired": false,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "contact",
+                            "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
+                            "isRequired": true,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "EmailContact",
+                                "PhoneContact",
+                                "PostalContact"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [
+                                {
+                                  "name": "email",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {
+                                    "format": "email"
+                                  },
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "emailVerified",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "boolean",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                }
+                              ],
+                              [
+                                {
+                                  "name": "phone",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "string",
+                                  "options": {
+                                    "pattern": "^\\+[1-9]\\d{6,14}$"
+                                  },
+                                  "items": [],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "smsOptIn",
+                                  "description": "",
+                                  "isRequired": false,
+                                  "valueType": "boolean",
+                                  "options": {},
+                                  "items": [],
+                                  "value": ""
+                                }
+                              ],
+                              [
+                                {
+                                  "name": "address",
+                                  "description": "",
+                                  "isRequired": true,
+                                  "valueType": "object",
+                                  "options": {},
+                                  "items": [
+                                    {
+                                      "name": "line1",
+                                      "description": "",
+                                      "isRequired": false,
+                                      "valueType": "string",
+                                      "options": {},
+                                      "items": [],
+                                      "value": ""
+                                    },
+                                    {
+                                      "name": "line2",
+                                      "description": "",
+                                      "isRequired": false,
+                                      "valueType": "anyOf",
+                                      "options": {
+                                        "schemaNames": [
+                                          "string",
+                                          "null"
+                                        ]
+                                      },
+                                      "items": [],
+                                      "value": "",
+                                      "complexItems": [
+                                        [],
+                                        []
+                                      ]
+                                    },
+                                    {
+                                      "name": "city",
+                                      "description": "",
+                                      "isRequired": false,
+                                      "valueType": "string",
+                                      "options": {},
+                                      "items": [],
+                                      "value": ""
+                                    },
+                                    {
+                                      "name": "postalCode",
+                                      "description": "",
+                                      "isRequired": false,
+                                      "valueType": "anyOf",
+                                      "options": {
+                                        "schemaNames": [
+                                          "string",
+                                          "integer"
+                                        ]
+                                      },
+                                      "items": [],
+                                      "value": "",
+                                      "complexItems": [
+                                        [],
+                                        []
+                                      ]
+                                    },
+                                    {
+                                      "name": "country",
+                                      "description": "",
+                                      "isRequired": true,
+                                      "valueType": "string",
+                                      "options": {
+                                        "pattern": "^[A-Z]{2}$"
+                                      },
+                                      "items": [],
+                                      "value": ""
+                                    }
+                                  ],
+                                  "value": ""
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "name": "tier",
+                            "description": "",
+                            "isRequired": false,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "Option 1",
+                                "Option 2",
+                                "Option 3"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "tags",
+                            "description": "Array whose items are a union of plain strings and structured tags.",
+                            "isRequired": false,
+                            "valueType": "array",
+                            "options": {},
+                            "items": [
+                              {
+                                "name": "0",
+                                "description": "Array whose items are a union of plain strings and structured tags.",
+                                "isRequired": false,
+                                "valueType": "array",
+                                "options": {},
+                                "items": [
+                                  {
+                                    "name": "anyOf",
+                                    "description": "Choose one of the following anyOf options",
+                                    "isRequired": false,
+                                    "valueType": "anyOf",
+                                    "options": {
+                                      "schemaNames": [
+                                        "string",
+                                        "object"
+                                      ]
+                                    },
+                                    "items": [],
+                                    "value": "",
+                                    "complexItems": [
+                                      [],
+                                      [
+                                        {
+                                          "name": "key",
+                                          "description": "",
+                                          "isRequired": true,
+                                          "valueType": "string",
+                                          "options": {},
+                                          "items": [],
+                                          "value": ""
+                                        },
+                                        {
+                                          "name": "value",
+                                          "description": "",
+                                          "isRequired": true,
+                                          "valueType": "string",
+                                          "options": {},
+                                          "items": [],
+                                          "value": ""
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                ],
+                                "value": ""
+                              }
+                            ],
+                            "value": ""
+                          },
+                          {
+                            "name": "metadata",
+                            "description": "",
+                            "isRequired": false,
+                            "valueType": "object",
+                            "options": {},
+                            "items": [],
+                            "value": ""
+                          },
+                          {
+                            "name": "defaultPaymentMethod",
+                            "description": "",
+                            "isRequired": false,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "PaymentMethod",
+                                "null"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              []
+                            ]
+                          },
+                          {
+                            "name": "createdAt",
+                            "description": "",
+                            "isRequired": true,
+                            "valueType": "anyOf",
+                            "options": {
+                              "schemaNames": [
+                                "string",
+                                "integer"
+                              ]
+                            },
+                            "items": [],
+                            "value": "",
+                            "complexItems": [
+                              [],
+                              []
+                            ]
+                          }
+                        ],
+                        "value": ""
+                      },
+                      {
+                        "name": "changes",
+                        "description": "",
+                        "isRequired": false,
+                        "valueType": "array",
+                        "options": {},
+                        "items": [
+                          {
+                            "name": "0",
+                            "description": "",
+                            "isRequired": false,
+                            "valueType": "array",
+                            "options": {},
+                            "items": [
+                              {
+                                "name": "path",
+                                "description": "",
+                                "isRequired": true,
+                                "valueType": "string",
+                                "options": {},
+                                "items": [],
+                                "value": ""
+                              },
+                              {
+                                "name": "from",
+                                "description": "Map value union — scalar, list of scalars, or nested object.",
+                                "isRequired": false,
+                                "valueType": "anyOf",
+                                "options": {
+                                  "schemaNames": [
+                                    "string",
+                                    "number",
+                                    "boolean",
+                                    "null",
+                                    "array",
+                                    "object"
+                                  ]
+                                },
+                                "items": [],
+                                "value": "",
+                                "complexItems": [
+                                  [],
+                                  [],
+                                  [],
+                                  [],
+                                  [
+                                    {
+                                      "name": "anyOf",
+                                      "description": "Choose one of the following anyOf options",
+                                      "isRequired": false,
+                                      "valueType": "anyOf",
+                                      "options": {
+                                        "schemaNames": [
+                                          "string",
+                                          "number"
+                                        ]
+                                      },
+                                      "items": [],
+                                      "value": "",
+                                      "complexItems": [
+                                        [],
+                                        []
+                                      ]
+                                    }
+                                  ],
+                                  []
+                                ]
+                              },
+                              {
+                                "name": "to",
+                                "description": "Map value union — scalar, list of scalars, or nested object.",
+                                "isRequired": false,
+                                "valueType": "anyOf",
+                                "options": {
+                                  "schemaNames": [
+                                    "string",
+                                    "number",
+                                    "boolean",
+                                    "null",
+                                    "array",
+                                    "object"
+                                  ]
+                                },
+                                "items": [],
+                                "value": "",
+                                "complexItems": [
+                                  [],
+                                  [],
+                                  [],
+                                  [],
+                                  [
+                                    {
+                                      "name": "anyOf",
+                                      "description": "Choose one of the following anyOf options",
+                                      "isRequired": false,
+                                      "valueType": "anyOf",
+                                      "options": {
+                                        "schemaNames": [
+                                          "string",
+                                          "number"
+                                        ]
+                                      },
+                                      "items": [],
+                                      "value": "",
+                                      "complexItems": [
+                                        [],
+                                        []
+                                      ]
+                                    }
+                                  ],
+                                  []
+                                ]
+                              }
+                            ],
+                            "value": ""
+                          }
+                        ],
+                        "value": ""
+                      }
+                    ],
+                    []
+                  ]
+                }
+              ],
+              "value": ""
+            }
+          ],
+          "value": ""
+        },
+        {
+          "name": "next",
+          "description": "",
+          "isRequired": false,
+          "valueType": "anyOf",
+          "options": {
+            "schemaNames": [
+              "string",
+              "null"
+            ]
+          },
+          "items": [],
+          "value": "",
+          "complexItems": [
+            [],
+            []
+          ]
+        }
+      ],
+      "contentType": "application/json"
+    }
+  ],
+  "showBaseUrl": false,
+  "showLanguageBox": false,
+  "showRequestDescription": true,
+  "showResponseDescription": true,
+  "errorCodes": [],
+  "statusCodes": [],
+  "dataExample": [],
+  "endpointSummary": [],
+  "endpointSummaryShowParams": true,
+  "errorCodesDisplayOnRight": true,
+  "statusCodesDisplayOnRight": true
+}
