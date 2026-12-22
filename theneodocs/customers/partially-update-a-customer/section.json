@@ -281,8 +281,7 @@
     "contentType": "application/json",
     "graphqlQuery": "",
     "codeExamples": [],
-    "auth": [],
-    "_id": "6ada4f17a811234d2ec1ddc4"
+    "auth": []
   },
   "responses": [
     {

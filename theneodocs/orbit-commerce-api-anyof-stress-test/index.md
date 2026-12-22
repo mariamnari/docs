@@ -2,7 +2,9 @@
 
 Sample spec built to exercise complex `anyOf` composition in documentation tooling.
 
-mariko's cvlilebebi
+mariko’s cvlilebebi
+
+mariam
 
 Patterns covered:
 
@@ -24,7 +26,7 @@ Patterns covered:
     
 9.  anyOf in query/path parameters
     
-10.  Top-level anyOf request body ("single or batch")
+10.  Top-level anyOf request body (“single or batch”)
     
 11.  Top-level anyOf response body
     
