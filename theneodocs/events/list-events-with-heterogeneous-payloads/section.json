@@ -28,7 +28,7 @@
     "contentType": "",
     "graphqlQuery": "",
     "codeExamples": [],
-    "_id": "6b2a614f58e35507f27216ac",
+    "_id": "6b2bb0c1be21204a6a20fba7",
     "auth": []
   },
   "responses": [
@@ -121,7 +121,7 @@
                   "complexItems": [
                     [
                       {
-                        "_id": "6b2a614f58e35507f27216b5",
+                        "_id": "6b2bb0c1be21204a6a20fbb0",
                         "name": "payment",
                         "description": "",
                         "isRequired": false,
@@ -129,7 +129,7 @@
                         "valueType": "allOf",
                         "items": [
                           {
-                            "_id": "6b2a614f58e35507f27216b6",
+                            "_id": "6b2bb0c1be21204a6a20fbb1",
                             "name": "amount",
                             "description": "Integer minor units (2599) or a decimal string (\"25.99\"). anyOf of primitives.",
                             "isRequired": true,
@@ -151,7 +151,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216b7",
+                            "_id": "6b2bb0c1be21204a6a20fbb2",
                             "name": "currency",
                             "description": "String-literal union via anyOf + const, with an open-ended fallback.",
                             "isRequired": true,
@@ -177,7 +177,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216b8",
+                            "_id": "6b2bb0c1be21204a6a20fbb3",
                             "name": "method",
                             "description": "anyOf with a discriminator. Renderers should still show all three branches.",
                             "isRequired": true,
@@ -205,7 +205,7 @@
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216b9",
+                                  "_id": "6b2bb0c1be21204a6a20fbb4",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
@@ -221,7 +221,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216ba",
+                                  "_id": "6b2bb0c1be21204a6a20fbb5",
                                   "name": "cardToken",
                                   "description": "",
                                   "isRequired": true,
@@ -237,7 +237,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216bb",
+                                  "_id": "6b2bb0c1be21204a6a20fbb6",
                                   "name": "threeDSecure",
                                   "description": "",
                                   "isRequired": false,
@@ -261,7 +261,7 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216bc",
+                                  "_id": "6b2bb0c1be21204a6a20fbb7",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
@@ -277,7 +277,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216bd",
+                                  "_id": "6b2bb0c1be21204a6a20fbb8",
                                   "name": "iban",
                                   "description": "",
                                   "isRequired": false,
@@ -293,7 +293,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216be",
+                                  "_id": "6b2bb0c1be21204a6a20fbb9",
                                   "name": "accountNumber",
                                   "description": "",
                                   "isRequired": false,
@@ -309,7 +309,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216bf",
+                                  "_id": "6b2bb0c1be21204a6a20fbba",
                                   "name": "routingNumber",
                                   "description": "",
                                   "isRequired": false,
@@ -327,7 +327,7 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216c0",
+                                  "_id": "6b2bb0c1be21204a6a20fbbb",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
@@ -343,7 +343,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216c1",
+                                  "_id": "6b2bb0c1be21204a6a20fbbc",
                                   "name": "provider",
                                   "description": "",
                                   "isRequired": true,
@@ -365,7 +365,7 @@
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216c2",
+                                  "_id": "6b2bb0c1be21204a6a20fbbd",
                                   "name": "walletToken",
                                   "description": "",
                                   "isRequired": true,
@@ -384,7 +384,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216c3",
+                            "_id": "6b2bb0c1be21204a6a20fbbe",
                             "name": "customer",
                             "description": "Existing customer ID, or an inline customer to create (anyOf mixing $ref and inline).",
                             "isRequired": false,
@@ -406,7 +406,7 @@
                               [],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216c4",
+                                  "_id": "6b2bb0c1be21204a6a20fbbf",
                                   "name": "newCustomer",
                                   "description": "",
                                   "isRequired": true,
@@ -414,7 +414,7 @@
                                   "valueType": "object",
                                   "items": [
                                     {
-                                      "_id": "6b2a614f58e35507f27216c5",
+                                      "_id": "6b2bb0c1be21204a6a20fbc0",
                                       "name": "nickname",
                                       "description": "",
                                       "isRequired": false,
@@ -430,7 +430,7 @@
                                       "complexItems": []
                                     },
                                     {
-                                      "_id": "6b2a614f58e35507f27216c6",
+                                      "_id": "6b2bb0c1be21204a6a20fbc1",
                                       "name": "contact",
                                       "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
                                       "isRequired": false,
@@ -450,7 +450,7 @@
                                       "complexItems": [
                                         [
                                           {
-                                            "_id": "6b2a614f58e35507f27216c7",
+                                            "_id": "6b2bb0c1be21204a6a20fbc2",
                                             "name": "email",
                                             "description": "",
                                             "isRequired": true,
@@ -467,7 +467,7 @@
                                             "complexItems": []
                                           },
                                           {
-                                            "_id": "6b2a614f58e35507f27216c8",
+                                            "_id": "6b2bb0c1be21204a6a20fbc3",
                                             "name": "emailVerified",
                                             "description": "",
                                             "isRequired": false,
@@ -485,7 +485,7 @@
                                         ],
                                         [
                                           {
-                                            "_id": "6b2a614f58e35507f27216c9",
+                                            "_id": "6b2bb0c1be21204a6a20fbc4",
                                             "name": "phone",
                                             "description": "",
                                             "isRequired": true,
@@ -502,7 +502,7 @@
                                             "complexItems": []
                                           },
                                           {
-                                            "_id": "6b2a614f58e35507f27216ca",
+                                            "_id": "6b2bb0c1be21204a6a20fbc5",
                                             "name": "smsOptIn",
                                             "description": "",
                                             "isRequired": false,
@@ -520,7 +520,7 @@
                                         ],
                                         [
                                           {
-                                            "_id": "6b2a614f58e35507f27216cb",
+                                            "_id": "6b2bb0c1be21204a6a20fbc6",
                                             "name": "address",
                                             "description": "",
                                             "isRequired": true,
@@ -528,7 +528,7 @@
                                             "valueType": "object",
                                             "items": [
                                               {
-                                                "_id": "6b2a614f58e35507f27216cc",
+                                                "_id": "6b2bb0c1be21204a6a20fbc7",
                                                 "name": "line1",
                                                 "description": "",
                                                 "isRequired": false,
@@ -544,7 +544,7 @@
                                                 "complexItems": []
                                               },
                                               {
-                                                "_id": "6b2a614f58e35507f27216cd",
+                                                "_id": "6b2bb0c1be21204a6a20fbc8",
                                                 "name": "line2",
                                                 "description": "",
                                                 "isRequired": false,
@@ -566,7 +566,7 @@
                                                 ]
                                               },
                                               {
-                                                "_id": "6b2a614f58e35507f27216ce",
+                                                "_id": "6b2bb0c1be21204a6a20fbc9",
                                                 "name": "city",
                                                 "description": "",
                                                 "isRequired": false,
@@ -582,7 +582,7 @@
                                                 "complexItems": []
                                               },
                                               {
-                                                "_id": "6b2a614f58e35507f27216cf",
+                                                "_id": "6b2bb0c1be21204a6a20fbca",
                                                 "name": "postalCode",
                                                 "description": "",
                                                 "isRequired": false,
@@ -604,7 +604,7 @@
                                                 ]
                                               },
                                               {
-                                                "_id": "6b2a614f58e35507f27216d0",
+                                                "_id": "6b2bb0c1be21204a6a20fbcb",
                                                 "name": "country",
                                                 "description": "",
                                                 "isRequired": true,
@@ -645,7 +645,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216d1",
+                            "_id": "6b2bb0c1be21204a6a20fbcc",
                             "name": "idempotencyKey",
                             "description": "Any string except the reserved value `retry` (anyOf combined with not).",
                             "isRequired": false,
@@ -667,7 +667,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216d2",
+                            "_id": "6b2bb0c1be21204a6a20fbcd",
                             "name": "id",
                             "description": "",
                             "isRequired": true,
@@ -683,7 +683,7 @@
                             "complexItems": []
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216d3",
+                            "_id": "6b2bb0c1be21204a6a20fbce",
                             "name": "status",
                             "description": "",
                             "isRequired": true,
@@ -713,7 +713,7 @@
                             "complexItems": []
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216d4",
+                            "_id": "6b2bb0c1be21204a6a20fbcf",
                             "name": "outcome",
                             "description": "oneOf -> allOf -> anyOf nesting. Each outcome type extends a base and adds a\nreason that is itself an anyOf.\n",
                             "isRequired": false,
@@ -732,7 +732,7 @@
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216d5",
+                                  "_id": "6b2bb0c1be21204a6a20fbd0",
                                   "name": "kind",
                                   "description": "",
                                   "isRequired": true,
@@ -748,7 +748,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216d6",
+                                  "_id": "6b2bb0c1be21204a6a20fbd1",
                                   "name": "riskScore",
                                   "description": "",
                                   "isRequired": false,
@@ -770,7 +770,7 @@
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216d7",
+                                  "_id": "6b2bb0c1be21204a6a20fbd2",
                                   "name": "settlement",
                                   "description": "",
                                   "isRequired": false,
@@ -789,7 +789,7 @@
                                   "complexItems": [
                                     [
                                       {
-                                        "_id": "6b2a614f58e35507f27216d8",
+                                        "_id": "6b2bb0c1be21204a6a20fbd3",
                                         "name": "settledAt",
                                         "description": "",
                                         "isRequired": false,
@@ -813,7 +813,7 @@
                                     ],
                                     [
                                       {
-                                        "_id": "6b2a614f58e35507f27216d9",
+                                        "_id": "6b2bb0c1be21204a6a20fbd4",
                                         "name": "expectedAt",
                                         "description": "",
                                         "isRequired": false,
@@ -840,7 +840,7 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216da",
+                                  "_id": "6b2bb0c1be21204a6a20fbd5",
                                   "name": "kind",
                                   "description": "",
                                   "isRequired": true,
@@ -856,7 +856,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216db",
+                                  "_id": "6b2bb0c1be21204a6a20fbd6",
                                   "name": "riskScore",
                                   "description": "",
                                   "isRequired": false,
@@ -878,7 +878,7 @@
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216dc",
+                                  "_id": "6b2bb0c1be21204a6a20fbd7",
                                   "name": "reason",
                                   "description": "",
                                   "isRequired": true,
@@ -898,7 +898,7 @@
                                     [],
                                     [
                                       {
-                                        "_id": "6b2a614f58e35507f27216dd",
+                                        "_id": "6b2bb0c1be21204a6a20fbd8",
                                         "name": "code",
                                         "description": "",
                                         "isRequired": true,
@@ -914,7 +914,7 @@
                                         "complexItems": []
                                       },
                                       {
-                                        "_id": "6b2a614f58e35507f27216de",
+                                        "_id": "6b2bb0c1be21204a6a20fbd9",
                                         "name": "message",
                                         "description": "",
                                         "isRequired": true,
@@ -930,7 +930,7 @@
                                         "complexItems": []
                                       },
                                       {
-                                        "_id": "6b2a614f58e35507f27216df",
+                                        "_id": "6b2bb0c1be21204a6a20fbda",
                                         "name": "retryable",
                                         "description": "",
                                         "isRequired": false,
@@ -950,7 +950,7 @@
                                           [],
                                           [
                                             {
-                                              "_id": "6b2a614f58e35507f27216e0",
+                                              "_id": "6b2bb0c1be21204a6a20fbdb",
                                               "name": "retryAfter",
                                               "description": "",
                                               "isRequired": false,
@@ -990,7 +990,7 @@
                         "complexItems": []
                       },
                       {
-                        "_id": "6b2a614f58e35507f27216e1",
+                        "_id": "6b2bb0c1be21204a6a20fbdc",
                         "name": "previous",
                         "description": "",
                         "isRequired": false,
@@ -1009,7 +1009,7 @@
                         "complexItems": [
                           [
                             {
-                              "_id": "6b2a614f58e35507f27216e2",
+                              "_id": "6b2bb0c1be21204a6a20fbdd",
                               "name": "status",
                               "description": "",
                               "isRequired": false,
@@ -1031,7 +1031,7 @@
                     ],
                     [
                       {
-                        "_id": "6b2a614f58e35507f27216e3",
+                        "_id": "6b2bb0c1be21204a6a20fbde",
                         "name": "customer",
                         "description": "",
                         "isRequired": false,
@@ -1039,7 +1039,7 @@
                         "valueType": "object",
                         "items": [
                           {
-                            "_id": "6b2a614f58e35507f27216e4",
+                            "_id": "6b2bb0c1be21204a6a20fbdf",
                             "name": "id",
                             "description": "",
                             "isRequired": true,
@@ -1055,7 +1055,7 @@
                             "complexItems": []
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216e5",
+                            "_id": "6b2bb0c1be21204a6a20fbe0",
                             "name": "nickname",
                             "description": "",
                             "isRequired": false,
@@ -1077,7 +1077,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216e6",
+                            "_id": "6b2bb0c1be21204a6a20fbe1",
                             "name": "contact",
                             "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
                             "isRequired": true,
@@ -1097,7 +1097,7 @@
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216e7",
+                                  "_id": "6b2bb0c1be21204a6a20fbe2",
                                   "name": "email",
                                   "description": "",
                                   "isRequired": true,
@@ -1114,7 +1114,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216e8",
+                                  "_id": "6b2bb0c1be21204a6a20fbe3",
                                   "name": "emailVerified",
                                   "description": "",
                                   "isRequired": false,
@@ -1132,7 +1132,7 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216e9",
+                                  "_id": "6b2bb0c1be21204a6a20fbe4",
                                   "name": "phone",
                                   "description": "",
                                   "isRequired": true,
@@ -1149,7 +1149,7 @@
                                   "complexItems": []
                                 },
                                 {
-                                  "_id": "6b2a614f58e35507f27216ea",
+                                  "_id": "6b2bb0c1be21204a6a20fbe5",
                                   "name": "smsOptIn",
                                   "description": "",
                                   "isRequired": false,
@@ -1167,7 +1167,7 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a614f58e35507f27216eb",
+                                  "_id": "6b2bb0c1be21204a6a20fbe6",
                                   "name": "address",
                                   "description": "",
                                   "isRequired": true,
@@ -1175,7 +1175,7 @@
                                   "valueType": "object",
                                   "items": [
                                     {
-                                      "_id": "6b2a614f58e35507f27216ec",
+                                      "_id": "6b2bb0c1be21204a6a20fbe7",
                                       "name": "line1",
                                       "description": "",
                                       "isRequired": false,
@@ -1191,7 +1191,7 @@
                                       "complexItems": []
                                     },
                                     {
-                                      "_id": "6b2a614f58e35507f27216ed",
+                                      "_id": "6b2bb0c1be21204a6a20fbe8",
                                       "name": "line2",
                                       "description": "",
                                       "isRequired": false,
@@ -1213,7 +1213,7 @@
                                       ]
                                     },
                                     {
-                                      "_id": "6b2a614f58e35507f27216ee",
+                                      "_id": "6b2bb0c1be21204a6a20fbe9",
                                       "name": "city",
                                       "description": "",
                                       "isRequired": false,
@@ -1229,7 +1229,7 @@
                                       "complexItems": []
                                     },
                                     {
-                                      "_id": "6b2a614f58e35507f27216ef",
+                                      "_id": "6b2bb0c1be21204a6a20fbea",
                                       "name": "postalCode",
                                       "description": "",
                                       "isRequired": false,
@@ -1251,7 +1251,7 @@
                                       ]
                                     },
                                     {
-                                      "_id": "6b2a614f58e35507f27216f0",
+                                      "_id": "6b2bb0c1be21204a6a20fbeb",
                                       "name": "country",
                                       "description": "",
                                       "isRequired": true,
@@ -1280,7 +1280,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216f1",
+                            "_id": "6b2bb0c1be21204a6a20fbec",
                             "name": "tier",
                             "description": "",
                             "isRequired": false,
@@ -1304,7 +1304,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216f2",
+                            "_id": "6b2bb0c1be21204a6a20fbed",
                             "name": "tags",
                             "description": "Array whose items are a union of plain strings and structured tags.",
                             "isRequired": false,
@@ -1312,7 +1312,7 @@
                             "valueType": "array",
                             "items": [
                               {
-                                "_id": "6b2a614f58e35507f27216f3",
+                                "_id": "6b2bb0c1be21204a6a20fbee",
                                 "name": "0",
                                 "description": "Array whose items are a union of plain strings and structured tags.",
                                 "isRequired": false,
@@ -1320,7 +1320,7 @@
                                 "valueType": "array",
                                 "items": [
                                   {
-                                    "_id": "6b2a614f58e35507f27216f4",
+                                    "_id": "6b2bb0c1be21204a6a20fbef",
                                     "name": "anyOf",
                                     "description": "Choose one of the following anyOf options",
                                     "isRequired": false,
@@ -1340,7 +1340,7 @@
                                       [],
                                       [
                                         {
-                                          "_id": "6b2a614f58e35507f27216f5",
+                                          "_id": "6b2bb0c1be21204a6a20fbf0",
                                           "name": "key",
                                           "description": "",
                                           "isRequired": true,
@@ -1356,7 +1356,7 @@
                                           "complexItems": []
                                         },
                                         {
-                                          "_id": "6b2a614f58e35507f27216f6",
+                                          "_id": "6b2bb0c1be21204a6a20fbf1",
                                           "name": "value",
                                           "description": "",
                                           "isRequired": true,
@@ -1393,7 +1393,7 @@
                             "complexItems": []
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216f7",
+                            "_id": "6b2bb0c1be21204a6a20fbf2",
                             "name": "metadata",
                             "description": "",
                             "isRequired": false,
@@ -1409,7 +1409,7 @@
                             "complexItems": []
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216f8",
+                            "_id": "6b2bb0c1be21204a6a20fbf3",
                             "name": "defaultPaymentMethod",
                             "description": "",
                             "isRequired": false,
@@ -1431,7 +1431,7 @@
                             ]
                           },
                           {
-                            "_id": "6b2a614f58e35507f27216f9",
+                            "_id": "6b2bb0c1be21204a6a20fbf4",
                             "name": "createdAt",
                             "description": "",
                             "isRequired": true,
@@ -1462,7 +1462,7 @@
                         "complexItems": []
                       },
                       {
-                        "_id": "6b2a614f58e35507f27216fa",
+                        "_id": "6b2bb0c1be21204a6a20fbf5",
                         "name": "changes",
                         "description": "",
                         "isRequired": false,
@@ -1470,7 +1470,7 @@
                         "valueType": "array",
                         "items": [
                           {
-                            "_id": "6b2a614f58e35507f27216fb",
+                            "_id": "6b2bb0c1be21204a6a20fbf6",
                             "name": "0",
                             "description": "",
                             "isRequired": false,
@@ -1478,7 +1478,7 @@
                             "valueType": "array",
                             "items": [
                               {
-                                "_id": "6b2a614f58e35507f27216fc",
+                                "_id": "6b2bb0c1be21204a6a20fbf7",
                                 "name": "path",
                                 "description": "",
                                 "isRequired": true,
@@ -1494,7 +1494,7 @@
                                 "complexItems": []
                               },
                               {
-                                "_id": "6b2a614f58e35507f27216fd",
+                                "_id": "6b2bb0c1be21204a6a20fbf8",
                                 "name": "from",
                                 "description": "Map value union — scalar, list of scalars, or nested object.",
                                 "isRequired": false,
@@ -1521,7 +1521,7 @@
                                   [],
                                   [
                                     {
-                                      "_id": "6b2a614f58e35507f27216fe",
+                                      "_id": "6b2bb0c1be21204a6a20fbf9",
                                       "name": "anyOf",
                                       "description": "Choose one of the following anyOf options",
                                       "isRequired": false,
@@ -1547,7 +1547,7 @@
                                 ]
                               },
                               {
-                                "_id": "6b2a614f58e35507f27216ff",
+                                "_id": "6b2bb0c1be21204a6a20fbfa",
                                 "name": "to",
                                 "description": "Map value union — scalar, list of scalars, or nested object.",
                                 "isRequired": false,
@@ -1574,7 +1574,7 @@
                                   [],
                                   [
                                     {
-                                      "_id": "6b2a614f58e35507f2721700",
+                                      "_id": "6b2bb0c1be21204a6a20fbfb",
                                       "name": "anyOf",
                                       "description": "Choose one of the following anyOf options",
                                       "isRequired": false,
