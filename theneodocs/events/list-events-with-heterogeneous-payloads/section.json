@@ -10,16 +10,10 @@
         "name": "since",
         "description": "ISO timestamp, Unix epoch seconds, or a relative duration like `-24h`.",
         "isRequired": false,
-        "value": "",
         "valueType": "string",
-        "items": [],
-        "options": {
-          "xml": {
-            "prefix": null
-          },
-          "schemaNames": []
-        },
-        "complexItems": []
+        "options": {},
+        "value": "",
+        "items": []
       }
     ],
     "body": [],
@@ -27,75 +21,60 @@
     "path": [],
     "contentType": "",
     "graphqlQuery": "",
-    "codeExamples": [],
-    "_id": "6b2a83ca58e35507f272992a",
-    "auth": []
+    "codeExamples": []
   },
   "responses": [
     {
       "name": "200",
+      "description": "Events",
       "status": "OK",
+      "statusCode": 200,
       "body": [
         {
           "name": "data",
           "description": "",
           "isRequired": true,
-          "value": "",
           "valueType": "array",
+          "options": {},
           "items": [
             {
               "name": "0",
               "description": "",
               "isRequired": false,
-              "value": "",
               "valueType": "array",
+              "options": {},
               "items": [
                 {
                   "name": "id",
                   "description": "",
                   "isRequired": true,
-                  "value": "",
                   "valueType": "string",
+                  "options": {},
                   "items": [],
-                  "options": {
-                    "xml": {
-                      "prefix": null
-                    },
-                    "schemaNames": []
-                  },
-                  "complexItems": []
+                  "value": ""
                 },
                 {
                   "name": "type",
                   "description": "",
                   "isRequired": true,
-                  "value": "",
                   "valueType": "string",
+                  "options": {},
                   "items": [],
-                  "options": {
-                    "xml": {
-                      "prefix": null
-                    },
-                    "schemaNames": []
-                  },
-                  "complexItems": []
+                  "value": ""
                 },
                 {
                   "name": "createdAt",
                   "description": "",
                   "isRequired": false,
-                  "value": "",
                   "valueType": "anyOf",
-                  "items": [],
                   "options": {
                     "schemaNames": [
                       "string",
                       "integer"
-                    ],
-                    "xml": {
-                      "prefix": null
-                    }
+                    ]
                   },
+                  "items": [],
+                  "value": "",
                   "complexItems": [
                     [],
                     []
@@ -105,70 +84,58 @@
                   "name": "data",
                   "description": "Event payload — three levels of anyOf nesting.",
                   "isRequired": true,
-                  "value": "",
                   "valueType": "anyOf",
-                  "items": [],
                   "options": {
                     "schemaNames": [
                       "PaymentEventData",
                       "CustomerEventData",
                       "GenericEventData"
-                    ],
-                    "xml": {
-                      "prefix": null
-                    }
+                    ]
                   },
+                  "items": [],
+                  "value": "",
                   "complexItems": [
                     [
                       {
-                        "_id": "6b2a83ca58e35507f27298dd",
                         "name": "payment",
                         "description": "",
                         "isRequired": false,
-                        "value": "",
                         "valueType": "allOf",
+                        "options": {},
                         "items": [
                           {
-                            "_id": "6b2a83ca58e35507f27298de",
                             "name": "amount",
                             "description": "Integer minor units (2599) or a decimal string (\"25.99\"). anyOf of primitives.",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "integer",
                                 "string"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               []
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298df",
                             "name": "currency",
                             "description": "String-literal union via anyOf + const, with an open-ended fallback.",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "Option 1",
                                 "Option 2",
                                 "Option 3",
                                 "string"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               [],
@@ -177,13 +144,10 @@
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298e0",
                             "name": "method",
                             "description": "anyOf with a discriminator. Renderers should still show all three branches.",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "CardMethod",
@@ -197,62 +161,43 @@
                                   "bank_transfer": "#/components/schemas/BankTransferMethod",
                                   "wallet": "#/components/schemas/WalletMethod"
                                 }
-                              },
-                              "xml": {
-                                "prefix": null
                               }
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e1",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e2",
                                   "name": "cardToken",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e3",
                                   "name": "threeDSecure",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "boolean",
                                       "string"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [],
                                     []
@@ -261,435 +206,292 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e4",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e5",
                                   "name": "iban",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e6",
                                   "name": "accountNumber",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e7",
                                   "name": "routingNumber",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e8",
                                   "name": "type",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298e9",
                                   "name": "provider",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "Option 1",
                                       "string"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [],
                                     []
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298ea",
                                   "name": "walletToken",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ]
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298eb",
                             "name": "customer",
                             "description": "Existing customer ID, or an inline customer to create (anyOf mixing $ref and inline).",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "integer",
                                 "ContactInfo",
                                 "object"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               [],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f27298ec",
                                   "name": "newCustomer",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "object",
+                                  "options": {},
                                   "items": [
                                     {
-                                      "_id": "6b2a83ca58e35507f27298ed",
                                       "name": "nickname",
                                       "description": "",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "string",
+                                      "options": {},
                                       "items": [],
-                                      "options": {
-                                        "xml": {
-                                          "prefix": null
-                                        },
-                                        "schemaNames": []
-                                      },
-                                      "complexItems": []
+                                      "value": ""
                                     },
                                     {
-                                      "_id": "6b2a83ca58e35507f27298ee",
                                       "name": "contact",
                                       "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "anyOf",
-                                      "items": [],
                                       "options": {
                                         "schemaNames": [
                                           "EmailContact",
                                           "PhoneContact",
                                           "PostalContact"
-                                        ],
-                                        "xml": {
-                                          "prefix": null
-                                        }
+                                        ]
                                       },
+                                      "items": [],
+                                      "value": "",
                                       "complexItems": [
                                         [
                                           {
-                                            "_id": "6b2a83ca58e35507f27298ef",
                                             "name": "email",
                                             "description": "",
                                             "isRequired": true,
-                                            "value": "",
                                             "valueType": "string",
-                                            "items": [],
                                             "options": {
-                                              "format": "email",
-                                              "xml": {
-                                                "prefix": null
-                                              },
-                                              "schemaNames": []
+                                              "format": "email"
                                             },
-                                            "complexItems": []
+                                            "items": [],
+                                            "value": ""
                                           },
                                           {
-                                            "_id": "6b2a83ca58e35507f27298f0",
                                             "name": "emailVerified",
                                             "description": "",
                                             "isRequired": false,
-                                            "value": "",
                                             "valueType": "boolean",
+                                            "options": {},
                                             "items": [],
-                                            "options": {
-                                              "xml": {
-                                                "prefix": null
-                                              },
-                                              "schemaNames": []
-                                            },
-                                            "complexItems": []
+                                            "value": ""
                                           }
                                         ],
                                         [
                                           {
-                                            "_id": "6b2a83ca58e35507f27298f1",
                                             "name": "phone",
                                             "description": "",
                                             "isRequired": true,
-                                            "value": "",
                                             "valueType": "string",
-                                            "items": [],
                                             "options": {
-                                              "pattern": "^\\+[1-9]\\d{6,14}$",
-                                              "xml": {
-                                                "prefix": null
-                                              },
-                                              "schemaNames": []
+                                              "pattern": "^\\+[1-9]\\d{6,14}$"
                                             },
-                                            "complexItems": []
+                                            "items": [],
+                                            "value": ""
                                           },
                                           {
-                                            "_id": "6b2a83ca58e35507f27298f2",
                                             "name": "smsOptIn",
                                             "description": "",
                                             "isRequired": false,
-                                            "value": "",
                                             "valueType": "boolean",
+                                            "options": {},
                                             "items": [],
-                                            "options": {
-                                              "xml": {
-                                                "prefix": null
-                                              },
-                                              "schemaNames": []
-                                            },
-                                            "complexItems": []
+                                            "value": ""
                                           }
                                         ],
                                         [
                                           {
-                                            "_id": "6b2a83ca58e35507f27298f3",
                                             "name": "address",
                                             "description": "",
                                             "isRequired": true,
-                                            "value": "",
                                             "valueType": "object",
+                                            "options": {},
                                             "items": [
                                               {
-                                                "_id": "6b2a83ca58e35507f27298f4",
                                                 "name": "line1",
                                                 "description": "",
                                                 "isRequired": false,
-                                                "value": "",
                                                 "valueType": "string",
+                                                "options": {},
                                                 "items": [],
-                                                "options": {
-                                                  "xml": {
-                                                    "prefix": null
-                                                  },
-                                                  "schemaNames": []
-                                                },
-                                                "complexItems": []
+                                                "value": ""
                                               },
                                               {
-                                                "_id": "6b2a83ca58e35507f27298f5",
                                                 "name": "line2",
                                                 "description": "",
                                                 "isRequired": false,
-                                                "value": "",
                                                 "valueType": "anyOf",
-                                                "items": [],
                                                 "options": {
                                                   "schemaNames": [
                                                     "string",
                                                     "null"
-                                                  ],
-                                                  "xml": {
-                                                    "prefix": null
-                                                  }
+                                                  ]
                                                 },
+                                                "items": [],
+                                                "value": "",
                                                 "complexItems": [
                                                   [],
                                                   []
                                                 ]
                                               },
                                               {
-                                                "_id": "6b2a83ca58e35507f27298f6",
                                                 "name": "city",
                                                 "description": "",
                                                 "isRequired": false,
-                                                "value": "",
                                                 "valueType": "string",
+                                                "options": {},
                                                 "items": [],
-                                                "options": {
-                                                  "xml": {
-                                                    "prefix": null
-                                                  },
-                                                  "schemaNames": []
-                                                },
-                                                "complexItems": []
+                                                "value": ""
                                               },
                                               {
-                                                "_id": "6b2a83ca58e35507f27298f7",
                                                 "name": "postalCode",
                                                 "description": "",
                                                 "isRequired": false,
-                                                "value": "",
                                                 "valueType": "anyOf",
-                                                "items": [],
                                                 "options": {
                                                   "schemaNames": [
                                                     "string",
                                                     "integer"
-                                                  ],
-                                                  "xml": {
-                                                    "prefix": null
-                                                  }
+                                                  ]
                                                 },
+                                                "items": [],
+                                                "value": "",
                                                 "complexItems": [
                                                   [],
                                                   []
                                                 ]
                                               },
                                               {
-                                                "_id": "6b2a83ca58e35507f27298f8",
                                                 "name": "country",
                                                 "description": "",
                                                 "isRequired": true,
-                                                "value": "",
                                                 "valueType": "string",
-                                                "items": [],
                                                 "options": {
-                                                  "pattern": "^[A-Z]{2}$",
-                                                  "xml": {
-                                                    "prefix": null
-                                                  },
-                                                  "schemaNames": []
+                                                  "pattern": "^[A-Z]{2}$"
                                                 },
-                                                "complexItems": []
+                                                "items": [],
+                                                "value": ""
                                               }
                                             ],
-                                            "options": {
-                                              "xml": {
-                                                "prefix": null
-                                              },
-                                              "schemaNames": []
-                                            },
-                                            "complexItems": []
+                                            "value": ""
                                           }
                                         ]
                                       ]
                                     }
                                   ],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ]
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298f9",
                             "name": "idempotencyKey",
                             "description": "Any string except the reserved value `retry` (anyOf combined with not).",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "string",
                                 "null"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               []
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298fa",
                             "name": "id",
                             "description": "",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "string",
+                            "options": {},
                             "items": [],
-                            "options": {
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
-                            },
-                            "complexItems": []
+                            "value": ""
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298fb",
                             "name": "status",
                             "description": "",
                             "isRequired": true,
-                            "value": "pending",
                             "valueType": "string",
-                            "items": [],
                             "options": {
                               "enumValue": [
                                 {
@@ -704,107 +506,81 @@
                                 {
                                   "value": "refunded"
                                 }
-                              ],
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
+                              ]
                             },
-                            "complexItems": []
+                            "items": [],
+                            "value": "pending"
                           },
                           {
-                            "_id": "6b2a83ca58e35507f27298fc",
                             "name": "outcome",
                             "description": "oneOf -> allOf -> anyOf nesting. Each outcome type extends a base and adds a\nreason that is itself an anyOf.\n",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "oneOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "OutcomeBase",
                                 "OutcomeBase"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f27298fd",
                                   "name": "kind",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298fe",
                                   "name": "riskScore",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "number",
                                       "null"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [],
                                     []
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f27298ff",
                                   "name": "settlement",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "object",
                                       "object"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [
                                       {
-                                        "_id": "6b2a83ca58e35507f2729900",
                                         "name": "settledAt",
                                         "description": "",
                                         "isRequired": false,
-                                        "value": "",
                                         "valueType": "anyOf",
-                                        "items": [],
                                         "options": {
                                           "schemaNames": [
                                             "string",
                                             "integer"
-                                          ],
-                                          "xml": {
-                                            "prefix": null
-                                          }
+                                          ]
                                         },
+                                        "items": [],
+                                        "value": "",
                                         "complexItems": [
                                           [],
                                           []
@@ -813,22 +589,18 @@
                                     ],
                                     [
                                       {
-                                        "_id": "6b2a83ca58e35507f2729901",
                                         "name": "expectedAt",
                                         "description": "",
                                         "isRequired": false,
-                                        "value": "",
                                         "valueType": "anyOf",
-                                        "items": [],
                                         "options": {
                                           "schemaNames": [
                                             "string",
                                             "integer"
-                                          ],
-                                          "xml": {
-                                            "prefix": null
-                                          }
+                                          ]
                                         },
+                                        "items": [],
+                                        "value": "",
                                         "complexItems": [
                                           [],
                                           []
@@ -840,132 +612,95 @@
                               ],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f2729902",
                                   "name": "kind",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f2729903",
                                   "name": "riskScore",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "number",
                                       "null"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [],
                                     []
                                   ]
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f2729904",
                                   "name": "reason",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "anyOf",
-                                  "items": [],
                                   "options": {
                                     "schemaNames": [
                                       "string",
                                       "object"
-                                    ],
-                                    "xml": {
-                                      "prefix": null
-                                    }
+                                    ]
                                   },
+                                  "items": [],
+                                  "value": "",
                                   "complexItems": [
                                     [],
                                     [
                                       {
-                                        "_id": "6b2a83ca58e35507f2729905",
                                         "name": "code",
                                         "description": "",
                                         "isRequired": true,
-                                        "value": "",
                                         "valueType": "string",
+                                        "options": {},
                                         "items": [],
-                                        "options": {
-                                          "xml": {
-                                            "prefix": null
-                                          },
-                                          "schemaNames": []
-                                        },
-                                        "complexItems": []
+                                        "value": ""
                                       },
                                       {
-                                        "_id": "6b2a83ca58e35507f2729906",
                                         "name": "message",
                                         "description": "",
                                         "isRequired": true,
-                                        "value": "",
                                         "valueType": "string",
+                                        "options": {},
                                         "items": [],
-                                        "options": {
-                                          "xml": {
-                                            "prefix": null
-                                          },
-                                          "schemaNames": []
-                                        },
-                                        "complexItems": []
+                                        "value": ""
                                       },
                                       {
-                                        "_id": "6b2a83ca58e35507f2729907",
                                         "name": "retryable",
                                         "description": "",
                                         "isRequired": false,
-                                        "value": "",
                                         "valueType": "anyOf",
-                                        "items": [],
                                         "options": {
                                           "schemaNames": [
                                             "boolean",
                                             "object"
-                                          ],
-                                          "xml": {
-                                            "prefix": null
-                                          }
+                                          ]
                                         },
+                                        "items": [],
+                                        "value": "",
                                         "complexItems": [
                                           [],
                                           [
                                             {
-                                              "_id": "6b2a83ca58e35507f2729908",
                                               "name": "retryAfter",
                                               "description": "",
                                               "isRequired": false,
-                                              "value": "",
                                               "valueType": "anyOf",
-                                              "items": [],
                                               "options": {
                                                 "schemaNames": [
                                                   "string",
                                                   "integer"
-                                                ],
-                                                "xml": {
-                                                  "prefix": null
-                                                }
+                                                ]
                                               },
+                                              "items": [],
+                                              "value": "",
                                               "complexItems": [
                                                 [],
                                                 []
@@ -981,48 +716,31 @@
                             ]
                           }
                         ],
-                        "options": {
-                          "xml": {
-                            "prefix": null
-                          },
-                          "schemaNames": []
-                        },
-                        "complexItems": []
+                        "value": ""
                       },
                       {
-                        "_id": "6b2a83ca58e35507f2729909",
                         "name": "previous",
                         "description": "",
                         "isRequired": false,
-                        "value": "",
                         "valueType": "anyOf",
-                        "items": [],
                         "options": {
                           "schemaNames": [
                             "object",
                             "null"
-                          ],
-                          "xml": {
-                            "prefix": null
-                          }
+                          ]
                         },
+                        "items": [],
+                        "value": "",
                         "complexItems": [
                           [
                             {
-                              "_id": "6b2a83ca58e35507f272990a",
                               "name": "status",
                               "description": "",
                               "isRequired": false,
-                              "value": "",
                               "valueType": "string",
+                              "options": {},
                               "items": [],
-                              "options": {
-                                "xml": {
-                                  "prefix": null
-                                },
-                                "schemaNames": []
-                              },
-                              "complexItems": []
+                              "value": ""
                             }
                           ],
                           []
@@ -1031,272 +749,191 @@
                     ],
                     [
                       {
-                        "_id": "6b2a83ca58e35507f272990b",
                         "name": "customer",
                         "description": "",
                         "isRequired": false,
-                        "value": "",
                         "valueType": "object",
+                        "options": {},
                         "items": [
                           {
-                            "_id": "6b2a83ca58e35507f272990c",
                             "name": "id",
                             "description": "",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "integer",
+                            "options": {},
                             "items": [],
-                            "options": {
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
-                            },
-                            "complexItems": []
+                            "value": ""
                           },
                           {
-                            "_id": "6b2a83ca58e35507f272990d",
                             "name": "nickname",
                             "description": "",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "string",
                                 "null"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               []
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f272990e",
                             "name": "contact",
                             "description": "At least one contact channel. Branches overlap on purpose:\nan object with both `email` and `phone` satisfies two branches, which is valid for anyOf\n(but would be invalid for oneOf).\n",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "EmailContact",
                                 "PhoneContact",
                                 "PostalContact"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f272990f",
                                   "name": "email",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
-                                  "items": [],
                                   "options": {
-                                    "format": "email",
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
+                                    "format": "email"
                                   },
-                                  "complexItems": []
+                                  "items": [],
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f2729910",
                                   "name": "emailVerified",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "boolean",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f2729911",
                                   "name": "phone",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "string",
-                                  "items": [],
                                   "options": {
-                                    "pattern": "^\\+[1-9]\\d{6,14}$",
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
+                                    "pattern": "^\\+[1-9]\\d{6,14}$"
                                   },
-                                  "complexItems": []
+                                  "items": [],
+                                  "value": ""
                                 },
                                 {
-                                  "_id": "6b2a83ca58e35507f2729912",
                                   "name": "smsOptIn",
                                   "description": "",
                                   "isRequired": false,
-                                  "value": "",
                                   "valueType": "boolean",
+                                  "options": {},
                                   "items": [],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ],
                               [
                                 {
-                                  "_id": "6b2a83ca58e35507f2729913",
                                   "name": "address",
                                   "description": "",
                                   "isRequired": true,
-                                  "value": "",
                                   "valueType": "object",
+                                  "options": {},
                                   "items": [
                                     {
-                                      "_id": "6b2a83ca58e35507f2729914",
                                       "name": "line1",
                                       "description": "",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "string",
+                                      "options": {},
                                       "items": [],
-                                      "options": {
-                                        "xml": {
-                                          "prefix": null
-                                        },
-                                        "schemaNames": []
-                                      },
-                                      "complexItems": []
+                                      "value": ""
                                     },
                                     {
-                                      "_id": "6b2a83ca58e35507f2729915",
                                       "name": "line2",
                                       "description": "",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "anyOf",
-                                      "items": [],
                                       "options": {
                                         "schemaNames": [
                                           "string",
                                           "null"
-                                        ],
-                                        "xml": {
-                                          "prefix": null
-                                        }
+                                        ]
                                       },
+                                      "items": [],
+                                      "value": "",
                                       "complexItems": [
                                         [],
                                         []
                                       ]
                                     },
                                     {
-                                      "_id": "6b2a83ca58e35507f2729916",
                                       "name": "city",
                                       "description": "",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "string",
+                                      "options": {},
                                       "items": [],
-                                      "options": {
-                                        "xml": {
-                                          "prefix": null
-                                        },
-                                        "schemaNames": []
-                                      },
-                                      "complexItems": []
+                                      "value": ""
                                     },
                                     {
-                                      "_id": "6b2a83ca58e35507f2729917",
                                       "name": "postalCode",
                                       "description": "",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "anyOf",
-                                      "items": [],
                                       "options": {
                                         "schemaNames": [
                                           "string",
                                           "integer"
-                                        ],
-                                        "xml": {
-                                          "prefix": null
-                                        }
+                                        ]
                                       },
+                                      "items": [],
+                                      "value": "",
                                       "complexItems": [
                                         [],
                                         []
                                       ]
                                     },
                                     {
-                                      "_id": "6b2a83ca58e35507f2729918",
                                       "name": "country",
                                       "description": "",
                                       "isRequired": true,
-                                      "value": "",
                                       "valueType": "string",
-                                      "items": [],
                                       "options": {
-                                        "pattern": "^[A-Z]{2}$",
-                                        "xml": {
-                                          "prefix": null
-                                        },
-                                        "schemaNames": []
+                                        "pattern": "^[A-Z]{2}$"
                                       },
-                                      "complexItems": []
+                                      "items": [],
+                                      "value": ""
                                     }
                                   ],
-                                  "options": {
-                                    "xml": {
-                                      "prefix": null
-                                    },
-                                    "schemaNames": []
-                                  },
-                                  "complexItems": []
+                                  "value": ""
                                 }
                               ]
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f2729919",
                             "name": "tier",
                             "description": "",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "Option 1",
                                 "Option 2",
                                 "Option 3"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               [],
@@ -1304,203 +941,138 @@
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f272991a",
                             "name": "tags",
                             "description": "Array whose items are a union of plain strings and structured tags.",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "array",
+                            "options": {},
                             "items": [
                               {
-                                "_id": "6b2a83ca58e35507f272991b",
                                 "name": "0",
                                 "description": "Array whose items are a union of plain strings and structured tags.",
                                 "isRequired": false,
-                                "value": "",
                                 "valueType": "array",
+                                "options": {},
                                 "items": [
                                   {
-                                    "_id": "6b2a83ca58e35507f272991c",
                                     "name": "anyOf",
                                     "description": "Choose one of the following anyOf options",
                                     "isRequired": false,
-                                    "value": "",
                                     "valueType": "anyOf",
-                                    "items": [],
                                     "options": {
                                       "schemaNames": [
                                         "string",
                                         "object"
-                                      ],
-                                      "xml": {
-                                        "prefix": null
-                                      }
+                                      ]
                                     },
+                                    "items": [],
+                                    "value": "",
                                     "complexItems": [
                                       [],
                                       [
                                         {
-                                          "_id": "6b2a83ca58e35507f272991d",
                                           "name": "key",
                                           "description": "",
                                           "isRequired": true,
-                                          "value": "",
                                           "valueType": "string",
+                                          "options": {},
                                           "items": [],
-                                          "options": {
-                                            "xml": {
-                                              "prefix": null
-                                            },
-                                            "schemaNames": []
-                                          },
-                                          "complexItems": []
+                                          "value": ""
                                         },
                                         {
-                                          "_id": "6b2a83ca58e35507f272991e",
                                           "name": "value",
                                           "description": "",
                                           "isRequired": true,
-                                          "value": "",
                                           "valueType": "string",
+                                          "options": {},
                                           "items": [],
-                                          "options": {
-                                            "xml": {
-                                              "prefix": null
-                                            },
-                                            "schemaNames": []
-                                          },
-                                          "complexItems": []
+                                          "value": ""
                                         }
                                       ]
                                     ]
                                   }
                                 ],
-                                "options": {
-                                  "xml": {
-                                    "prefix": null
-                                  },
-                                  "schemaNames": []
-                                },
-                                "complexItems": []
+                                "value": ""
                               }
                             ],
-                            "options": {
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
-                            },
-                            "complexItems": []
+                            "value": ""
                           },
                           {
-                            "_id": "6b2a83ca58e35507f272991f",
                             "name": "metadata",
                             "description": "",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "object",
+                            "options": {},
                             "items": [],
-                            "options": {
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
-                            },
-                            "complexItems": []
+                            "value": ""
                           },
                           {
-                            "_id": "6b2a83ca58e35507f2729920",
                             "name": "defaultPaymentMethod",
                             "description": "",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "PaymentMethod",
                                 "null"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               []
                             ]
                           },
                           {
-                            "_id": "6b2a83ca58e35507f2729921",
                             "name": "createdAt",
                             "description": "",
                             "isRequired": true,
-                            "value": "",
                             "valueType": "anyOf",
-                            "items": [],
                             "options": {
                               "schemaNames": [
                                 "string",
                                 "integer"
-                              ],
-                              "xml": {
-                                "prefix": null
-                              }
+                              ]
                             },
+                            "items": [],
+                            "value": "",
                             "complexItems": [
                               [],
                               []
                             ]
                           }
                         ],
-                        "options": {
-                          "xml": {
-                            "prefix": null
-                          },
-                          "schemaNames": []
-                        },
-                        "complexItems": []
+                        "value": ""
                       },
                       {
-                        "_id": "6b2a83ca58e35507f2729922",
                         "name": "changes",
                         "description": "",
                         "isRequired": false,
-                        "value": "",
                         "valueType": "array",
+                        "options": {},
                         "items": [
                           {
-                            "_id": "6b2a83ca58e35507f2729923",
                             "name": "0",
                             "description": "",
                             "isRequired": false,
-                            "value": "",
                             "valueType": "array",
+                            "options": {},
                             "items": [
                               {
-                                "_id": "6b2a83ca58e35507f2729924",
                                 "name": "path",
                                 "description": "",
                                 "isRequired": true,
-                                "value": "",
                                 "valueType": "string",
+                                "options": {},
                                 "items": [],
-                                "options": {
-                                  "xml": {
-                                    "prefix": null
-                                  },
-                                  "schemaNames": []
-                                },
-                                "complexItems": []
+                                "value": ""
                               },
                               {
-                                "_id": "6b2a83ca58e35507f2729925",
                                 "name": "from",
                                 "description": "Map value union — scalar, list of scalars, or nested object.",
                                 "isRequired": false,
-                                "value": "",
                                 "valueType": "anyOf",
-                                "items": [],
                                 "options": {
                                   "schemaNames": [
                                     "string",
@@ -1509,11 +1081,10 @@
                                     "null",
                                     "array",
                                     "object"
-                                  ],
-                                  "xml": {
-                                    "prefix": null
-                                  }
+                                  ]
                                 },
+                                "items": [],
+                                "value": "",
                                 "complexItems": [
                                   [],
                                   [],
@@ -1521,22 +1092,18 @@
                                   [],
                                   [
                                     {
-                                      "_id": "6b2a83ca58e35507f2729926",
                                       "name": "anyOf",
                                       "description": "Choose one of the following anyOf options",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "anyOf",
-                                      "items": [],
                                       "options": {
                                         "schemaNames": [
                                           "string",
                                           "number"
-                                        ],
-                                        "xml": {
-                                          "prefix": null
-                                        }
+                                        ]
                                       },
+                                      "items": [],
+                                      "value": "",
                                       "complexItems": [
                                         [],
                                         []
@@ -1547,13 +1114,10 @@
                                 ]
                               },
                               {
-                                "_id": "6b2a83ca58e35507f2729927",
                                 "name": "to",
                                 "description": "Map value union — scalar, list of scalars, or nested object.",
                                 "isRequired": false,
-                                "value": "",
                                 "valueType": "anyOf",
-                                "items": [],
                                 "options": {
                                   "schemaNames": [
                                     "string",
@@ -1562,11 +1126,10 @@
                                     "null",
                                     "array",
                                     "object"
-                                  ],
-                                  "xml": {
-                                    "prefix": null
-                                  }
+                                  ]
                                 },
+                                "items": [],
+                                "value": "",
                                 "complexItems": [
                                   [],
                                   [],
@@ -1574,22 +1137,18 @@
                                   [],
                                   [
                                     {
-                                      "_id": "6b2a83ca58e35507f2729928",
                                       "name": "anyOf",
                                       "description": "Choose one of the following anyOf options",
                                       "isRequired": false,
-                                      "value": "",
                                       "valueType": "anyOf",
-                                      "items": [],
                                       "options": {
                                         "schemaNames": [
                                           "string",
                                           "number"
-                                        ],
-                                        "xml": {
-                                          "prefix": null
-                                        }
+                                        ]
                                       },
+                                      "items": [],
+                                      "value": "",
                                       "complexItems": [
                                         [],
                                         []
@@ -1600,69 +1159,40 @@
                                 ]
                               }
                             ],
-                            "options": {
-                              "xml": {
-                                "prefix": null
-                              },
-                              "schemaNames": []
-                            },
-                            "complexItems": []
+                            "value": ""
                           }
                         ],
-                        "options": {
-                          "xml": {
-                            "prefix": null
-                          },
-                          "schemaNames": []
-                        },
-                        "complexItems": []
+                        "value": ""
                       }
                     ],
                     []
                   ]
                 }
               ],
-              "options": {
-                "xml": {
-                  "prefix": null
-                },
-                "schemaNames": []
-              },
-              "complexItems": []
+              "value": ""
             }
           ],
-          "options": {
-            "xml": {
-              "prefix": null
-            },
-            "schemaNames": []
-          },
-          "complexItems": []
+          "value": ""
         },
         {
           "name": "next",
           "description": "",
           "isRequired": false,
-          "value": "",
           "valueType": "anyOf",
-          "items": [],
           "options": {
             "schemaNames": [
               "string",
               "null"
-            ],
-            "xml": {
-              "prefix": null
-            }
+            ]
           },
+          "items": [],
+          "value": "",
           "complexItems": [
             [],
             []
           ]
         }
       ],
-      "statusCode": 200,
-      "description": "Events",
       "contentType": "application/json"
     }
   ],
