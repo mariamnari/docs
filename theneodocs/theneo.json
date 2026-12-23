@@ -1,7 +1,7 @@
 {
   "id": "6ac66d89b1159540ad00e9a9",
   "name": "anyof",
-  "lastExport": "2026-12-23T11:27:20.823Z",
+  "lastExport": "2026-12-23T12:02:32.455Z",
   "baseUrl": "https://api.orbit-commerce.example/v1",
   "productionTitle": "",
   "sandboxBaseUrl": "",
@@ -126,6 +126,7 @@
       "name": "New Section",
       "slug": "new-section-1",
       "children": [],
+      "icon": "",
       "isHeader": false,
       "externalPageLink": "",
       "isNewTab": false,
